@@ -23,7 +23,7 @@ const projects: Project[] = [
     subtitle: "Restaurant Website & QR Ordering",
     problem: "Guests waited for staff to take orders, and menus were hard to update.",
     built: "Guests scan a QR code at the table and order. Staff see orders live on a dashboard, and the team updates menus and events without a developer.",
-    result: "Live since 2024. Used daily by staff to manage menu updates and table orders.",
+    result: "Used daily by staff to manage menu updates and table orders.",
     tags: ["HTML/CSS/JS", "Prismic", "Supabase", "PostgreSQL"],
     media: (
       <Image src="/spot.jpg" alt="The Spot - Kitchen & Cocktail Lounge" width={800} height={450} className="h-full w-full object-cover" />
