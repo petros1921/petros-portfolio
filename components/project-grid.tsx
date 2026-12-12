@@ -14,7 +14,7 @@ const projects: Project[] = [
     result: "[Add how long it’s been used, what changed, or a quote from the owner]",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
     media: (
-      <Image src="/mekbeb.png" alt="Garage Management System" width={800} height={450} className="h-full w-full object-cover" />
+      <Image src="/mekbib-dashboard.jpg" alt="Garage Management System" width={800} height={450} className="h-full w-full object-cover" />
     ),
   },
   {
@@ -28,7 +28,7 @@ const projects: Project[] = [
     media: (
       <Image src="/spot.jpg" alt="The Spot - Kitchen & Cocktail Lounge" width={800} height={450} className="h-full w-full object-cover" />
     ),
-    liveUrl: "https://thespotaddis.com",
+    liveUrl: "https://thespotaddis.netlify.app/",
     href: "https://github.com/petros1921/The-Spot-Website",
   },
   {
